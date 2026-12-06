@@ -1,0 +1,6 @@
+{
+  "name": "UkCapGainsCue — UK Capital Gains Tax, PRR & Timing Comparator",
+  "description": "100% client-side UK Capital Gains Tax (CGT), Private Residence Relief (PRR), allowable purchase/improvement/sale cost, and tax-year timing comparator for residential property, buy-to-let, and investments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

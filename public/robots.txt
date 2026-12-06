@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ukcapgainscue.bastelar.com/sitemap.xml
