@@ -143,7 +143,7 @@ export const zh: TranslationSchema = {
     faqTitle: '英国 CGT 与 PRR 常见问题',
   },
   footer: {
-    copyright: 'UkCapGainsCue · 规范域名 ukcapgainscue.bastelar.com',
+    copyright: 'UkCapGainsCue · 规范域名 bastelar.com/uk/capital-gains-tax/',
     localMode: '100% 本地确定性引擎 · 无服务器存储',
   },
 };
@@ -289,7 +289,7 @@ export const ja: TranslationSchema = {
     faqTitle: '英国 CGT・PRR に関するよくある質問',
   },
   footer: {
-    copyright: 'UkCapGainsCue · ukcapgainscue.bastelar.com',
+    copyright: 'UkCapGainsCue · bastelar.com/uk/capital-gains-tax/',
     localMode: '100% クライアント完結 · サーバー送信なし',
   },
 };

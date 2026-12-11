@@ -271,7 +271,7 @@ export const es: TranslationSchema = {
   disclaimer:
     '100% client-side UK Capital Gains Tax (CGT), Private Residence Relief (PRR), allowable purchase/improvement/sale cost & tax-year timing calculator for residential property, buy-to-let, and investments. Educational and planning utility only — not chartered tax adviser, CPA, legal, or HMRC advice; statutory rates, annual exempt amounts, PRR eligibility, and tax-year rules depend on individual circumstances, ownership history, and HMRC guidance. Never enter UTRs, NINOs, personal addresses, bank accounts, or login credentials. All scenarios, notes, and shared links run locally in your browser without a backend or AI API calls.',
   footer: {
-    copyright: 'UkCapGainsCue · Utilidad canónica en ukcapgainscue.bastelar.com',
+    copyright: 'UkCapGainsCue · Utilidad canónica en bastelar.com/uk/capital-gains-tax/',
     localMode: 'Motor Determinista 100% Local · Sin Almacenamiento en Servidores',
   },
 };

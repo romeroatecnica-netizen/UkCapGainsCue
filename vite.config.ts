@@ -7,11 +7,12 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   const rootDir = import.meta.dirname;
   return {
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
-      // Copies src/assets into dist/ so root-relative URLs still resolve
-      // in production builds.
+      // Copies src/assets into dist/ so relative URLs (./src/assets/...) resolve
+      // cleanly when deployed in a subfolder.
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',

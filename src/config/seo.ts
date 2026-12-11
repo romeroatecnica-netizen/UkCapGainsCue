@@ -1,4 +1,4 @@
-export const CANONICAL_ORIGIN = 'https://ukcapgainscue.bastelar.com';
+export const CANONICAL_ORIGIN = 'https://bastelar.com/uk/capital-gains-tax';
 
 export const SUPPORTED_LANGUAGES = [
   'en',
@@ -114,6 +114,7 @@ export function syncHeadSeo(payload: DynamicSeoPayload): void {
         '@id': `${canonicalUrl}#webapp`,
         name: appName,
         url: canonicalUrl,
+        mainEntityOfPage: canonicalUrl,
         inLanguage: lang,
         applicationCategory: 'FinanceApplication',
         operatingSystem: 'All',
@@ -129,6 +130,7 @@ export function syncHeadSeo(payload: DynamicSeoPayload): void {
       {
         '@type': 'HowTo',
         '@id': `${canonicalUrl}#howto`,
+        mainEntityOfPage: canonicalUrl,
         name: title,
         description,
         inLanguage: lang,
