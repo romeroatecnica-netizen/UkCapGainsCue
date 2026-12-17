@@ -1,4 +1,4 @@
-export const CANONICAL_ORIGIN = 'https://bastelar.com/uk/capital-gains-tax';
+export const CANONICAL_ORIGIN = 'https://bastelar.com/uk/ukcapgainscue/';
 
 export const SUPPORTED_LANGUAGES = [
   'en',
@@ -29,7 +29,7 @@ export const LANGUAGE_LABELS: Record<LanguageCode, { name: string; nativeName: s
 };
 
 export function getCanonicalUrlForLang(lang: LanguageCode): string {
-  return lang === 'en' ? `${CANONICAL_ORIGIN}/` : `${CANONICAL_ORIGIN}/?lang=${lang}`;
+  return lang === 'en' ? CANONICAL_ORIGIN : `${CANONICAL_ORIGIN}?lang=${lang}`;
 }
 
 export interface DynamicSeoPayload {
@@ -91,7 +91,7 @@ export function syncHeadSeo(payload: DynamicSeoPayload): void {
     link.setAttribute('href', href);
   };
 
-  ensureAlternate('x-default', `${CANONICAL_ORIGIN}/`);
+  ensureAlternate('x-default', CANONICAL_ORIGIN);
   for (const code of SUPPORTED_LANGUAGES) {
     ensureAlternate(code, getCanonicalUrlForLang(code));
   }
@@ -144,6 +144,7 @@ export function syncHeadSeo(payload: DynamicSeoPayload): void {
       {
         '@type': 'FAQPage',
         '@id': `${canonicalUrl}#faq`,
+        mainEntityOfPage: canonicalUrl,
         inLanguage: lang,
         mainEntity: faqs.map((item) => ({
           '@type': 'Question',

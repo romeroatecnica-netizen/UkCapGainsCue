@@ -149,7 +149,7 @@ export const fr: TranslationSchema = {
     faqTitle: 'Questions Fréquentes sur le CGT au Royaume-Uni',
   },
   footer: {
-    copyright: 'UkCapGainsCue · Domaine canonique bastelar.com/uk/capital-gains-tax/',
+    copyright: 'UkCapGainsCue · Domaine canonique bastelar.com/uk/ukcapgainscue/',
     localMode: 'Moteur 100 % Local · Aucune Donnée Envoyée',
   },
 };
@@ -296,7 +296,7 @@ export const de: TranslationSchema = {
     faqTitle: 'Häufige Fragen zu UK CGT & PRR',
   },
   footer: {
-    copyright: 'UkCapGainsCue · Kanonische URL bastelar.com/uk/capital-gains-tax/',
+    copyright: 'UkCapGainsCue · Kanonische URL bastelar.com/uk/ukcapgainscue/',
     localMode: '100 % Client-Side · Keine Server-Speicherung',
   },
 };
@@ -443,7 +443,7 @@ export const pt: TranslationSchema = {
     faqTitle: 'Perguntas Frequentes sobre UK CGT e PRR',
   },
   footer: {
-    copyright: 'UkCapGainsCue · Domínio canónico bastelar.com/uk/capital-gains-tax/',
+    copyright: 'UkCapGainsCue · Domínio canónico bastelar.com/uk/ukcapgainscue/',
     localMode: 'Motor 100% Local · Sem Envio para Servidores',
   },
 };

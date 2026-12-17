@@ -143,7 +143,7 @@ export const ar: TranslationSchema = {
     faqTitle: 'الأسئلة الشائعة حول UK CGT و PRR',
   },
   footer: {
-    copyright: 'UkCapGainsCue · النطاق الأساسي bastelar.com/uk/capital-gains-tax/',
+    copyright: 'UkCapGainsCue · النطاق الأساسي bastelar.com/uk/ukcapgainscue/',
     localMode: 'محرك حتمي 100% محلي · دون تخزين على الخادم',
   },
 };
@@ -289,7 +289,7 @@ export const hi: TranslationSchema = {
     faqTitle: 'UK CGT और PRR पर अक्सर पूछे जाने वाले प्रश्न',
   },
   footer: {
-    copyright: 'UkCapGainsCue · bastelar.com/uk/capital-gains-tax/',
+    copyright: 'UkCapGainsCue · bastelar.com/uk/ukcapgainscue/',
     localMode: '100% क्लाइंट-साइड इंजन · कोई सर्वर स्टोरेज नहीं',
   },
 };
@@ -435,7 +435,7 @@ export const ru: TranslationSchema = {
     faqTitle: 'Частые вопросы по UK CGT и PRR',
   },
   footer: {
-    copyright: 'UkCapGainsCue · bastelar.com/uk/capital-gains-tax/',
+    copyright: 'UkCapGainsCue · bastelar.com/uk/ukcapgainscue/',
     localMode: '100% локальные вычисления в браузере',
   },
 };
