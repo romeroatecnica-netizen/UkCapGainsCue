@@ -15,7 +15,8 @@ export interface TranslationSchema {
   seoDescription: string;
   appName: string;
   nav: {
-    calculator: string;
+    backToHub: string;
+    simulator: string;
     prrCosts: string;
     timingSplit: string;
     taxGuide: string;
@@ -154,6 +155,33 @@ export interface TranslationSchema {
     faqTitle: string;
     faqs: Array<{ q: string; a: string }>;
     howToSteps: Array<{ name: string; text: string }>;
+  };
+  related: {
+    title: string;
+    subtitle: string;
+    openTool: string;
+  };
+  trust: {
+    aboutTitle: string;
+    aboutParagraphs: string[];
+    methodologyTitle: string;
+    methodologyNote: string;
+    privacyTitle: string;
+    privacySummary: string;
+    privacyLinkLabel: string;
+    cookiesTitle: string;
+    cookiesSummary: string;
+    legalTitle: string;
+    legalSummary: string;
+    contactTitle: string;
+    contactSummary: string;
+    hubLinkLabel: string;
+  };
+  privacyBanner: {
+    title: string;
+    description: string;
+    acceptAll: string;
+    essentialOnly: string;
   };
   disclaimer: string;
   footer: {

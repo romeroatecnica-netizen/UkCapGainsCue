@@ -1,11 +1,15 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { CalculatorWorkspace } from './components/CalculatorWorkspace';
+import { ConditionalPrivacyBanner } from './components/ConditionalPrivacyBanner';
 import { EditorialGuide } from './components/EditorialGuide';
 import { TopBar } from './components/TopBar';
 import {
   CANONICAL_ORIGIN,
-  getCanonicalUrlForLang,
+  CONTACT_EMAIL,
+  getCanonicalUrl,
+  HUB_ORIGIN,
   LanguageCode,
+  PRIVACY_URL,
   syncHeadSeo,
 } from './config/seo';
 import { detectInitialLanguage, LANG_STORAGE_KEY, TRANSLATIONS } from './i18n';
@@ -68,7 +72,7 @@ export default function App() {
     }
   }, [input]);
 
-  // Persist language preference & sync dynamic canonical SEO + JSON-LD
+  // Persist language preference & sync dynamic SEO while keeping canonical URL fixed and clean
   useEffect(() => {
     try {
       window.localStorage.setItem(LANG_STORAGE_KEY, lang);
@@ -88,14 +92,13 @@ export default function App() {
 
   const handleChangeLang = useCallback((nextLang: LanguageCode) => {
     setLang(nextLang);
+    // Keep URL clean without ?lang= query parameters
     try {
       const url = new URL(window.location.href);
-      if (nextLang === 'en') {
+      if (url.searchParams.has('lang')) {
         url.searchParams.delete('lang');
-      } else {
-        url.searchParams.set('lang', nextLang);
+        window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
       }
-      window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
     } catch {
       // Ignore history restrictions
     }
@@ -118,7 +121,7 @@ export default function App() {
 
   const handleCopyShareLink = useCallback(async (): Promise<boolean> => {
     const hash = encodeStateToHash(input);
-    const shareUrl = `${getCanonicalUrlForLang(lang)}${hash}`;
+    const shareUrl = `${getCanonicalUrl()}${hash}`;
     try {
       if (window.location.hash !== hash) {
         window.history.replaceState({}, '', `${window.location.pathname}${window.location.search}${hash}`);
@@ -128,18 +131,18 @@ export default function App() {
     } catch {
       return false;
     }
-  }, [input, lang]);
+  }, [input]);
 
   const whatsappHref = useMemo(() => {
     const hash = encodeStateToHash(input);
-    const canonicalShareUrl = `${getCanonicalUrlForLang(lang)}${hash}`;
+    const canonicalShareUrl = `${getCanonicalUrl()}${hash}`;
     const summaryText = `${t.actions.whatsappMessage} ${t.kpis.netCapitalGain}: ${formatGBP(
       result.netGainBeforeRelief
     )} | ${t.kpis.prrExempt}: ${formatGBP(result.prrExemptAmount)} | ${t.kpis.estimatedCgt}: ${formatGBP(
       result.currentYear.totalTax
     )} | ${t.breakdown.scenarioSplitDefer}: ${formatGBP(result.splitTotalTax)} (${canonicalShareUrl})`;
     return `https://wa.me/?text=${encodeURIComponent(summaryText)}`;
-  }, [input, lang, result, t]);
+  }, [input, result, t]);
 
   const handleExportJson = useCallback(() => {
     const payload = {
@@ -225,7 +228,9 @@ export default function App() {
         {/* Print-only Header */}
         <div className="print-only border-b border-slate-300 pb-3">
           <div className="font-display text-lg font-bold text-slate-900">{t.appName}</div>
-          <div className="text-xs text-slate-600">{t.seoTitle}</div>
+          <div className="text-xs text-slate-600">
+            {t.seoTitle} · {CANONICAL_ORIGIN}
+          </div>
         </div>
 
         {/* Hero Section */}
@@ -238,7 +243,7 @@ export default function App() {
           <p className="text-xs font-medium text-[#059669]">{t.hero.privacyBanner}</p>
         </section>
 
-        {/* Main Interactive Calculator & Visualizations */}
+        {/* Main Interactive Simulator & Visualizations */}
         <CalculatorWorkspace
           t={t}
           input={input}
@@ -256,16 +261,47 @@ export default function App() {
           onReset={handleReset}
         />
 
-        {/* Editorial SEO Guide, FAQ & Transparent Disclaimer */}
-        <EditorialGuide t={t} />
+        {/* Editorial Guide, FAQ, Related Tools & Trust/Legal Block */}
+        <EditorialGuide t={t} lang={lang} />
       </main>
 
       <footer className="no-print border-t border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-[1280px] flex-col gap-2 px-4 py-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-          <span>{t.footer.copyright}</span>
-          <span>{t.footer.localMode}</span>
+        <div className="mx-auto max-w-[1280px] space-y-4 px-4 py-6 text-xs text-slate-500 sm:px-6 lg:px-8">
+          <nav
+            aria-label="Legal and catalogue links"
+            className="flex flex-wrap items-center gap-x-5 gap-y-2 font-medium text-slate-600"
+          >
+            <a href={HUB_ORIGIN} className="hover:text-[#1E40AF] hover:underline underline-offset-4">
+              {t.trust.hubLinkLabel}
+            </a>
+            <a href={PRIVACY_URL} className="hover:text-[#1E40AF] hover:underline underline-offset-4">
+              {t.trust.privacyTitle}
+            </a>
+            <a href="#cookies" className="hover:text-[#1E40AF] hover:underline underline-offset-4">
+              {t.trust.cookiesTitle}
+            </a>
+            <a href="#legal" className="hover:text-[#1E40AF] hover:underline underline-offset-4">
+              {t.trust.legalTitle}
+            </a>
+            <a href="#about-trust" className="hover:text-[#1E40AF] hover:underline underline-offset-4">
+              {t.trust.aboutTitle}
+            </a>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="hover:text-[#1E40AF] hover:underline underline-offset-4"
+            >
+              {CONTACT_EMAIL}
+            </a>
+          </nav>
+
+          <div className="flex flex-col gap-1.5 border-t border-slate-100 pt-4 sm:flex-row sm:items-center sm:justify-between">
+            <span>{t.footer.copyright}</span>
+            <span>{t.footer.localMode}</span>
+          </div>
         </div>
       </footer>
+
+      <ConditionalPrivacyBanner t={t} />
     </div>
   );
 }

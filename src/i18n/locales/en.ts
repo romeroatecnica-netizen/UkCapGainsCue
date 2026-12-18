@@ -1,15 +1,16 @@
 import { TranslationSchema } from '../types';
 
 export const en: TranslationSchema = {
-  seoTitle: 'UkCapGainsCue — UK Capital Gains Tax & PRR Calculator',
+  seoTitle: 'UkCapGainsCue — UK Capital Gains Tax, PRR & Timing Simulator',
   seoDescription:
-    'Calculate UK Capital Gains Tax, Private Residence Relief (PRR), allowable purchase & improvement costs, and tax-year split timing 100% locally in your browser.',
+    'Practical UK Capital Gains Tax (CGT) simulator and guide: model Private Residence Relief (PRR), allowable purchase and improvement costs, and tax-year split timing locally in your browser.',
   appName: 'UkCapGainsCue',
   nav: {
-    calculator: 'Calculator',
+    backToHub: 'All tools · bastelar.com',
+    simulator: 'Simulator',
     prrCosts: 'PRR & Costs',
     timingSplit: 'Timing Split',
-    taxGuide: 'Tax Guide',
+    taxGuide: 'Practical Guide',
     faq: 'FAQ',
     printBtn: 'Print Summary',
   },
@@ -108,7 +109,7 @@ export const en: TranslationSchema = {
     notesPrivacyHint: 'Stored only in your browser localStorage. Never enter personal IDs, addresses, or account numbers.',
   },
   breakdown: {
-    ledgerTitle: 'Calculation Ledger & Band Allocation',
+    ledgerTitle: 'Summary Ledger & Band Allocation',
     grossGain: 'Gross Gain (Proceeds − Purchase Price)',
     lessAllowableCosts: 'Less: Allowable Purchase, Improvement & Sale Costs',
     netGainBeforePrr: 'Net Gain Before Reliefs',
@@ -132,7 +133,7 @@ export const en: TranslationSchema = {
     visualTitle: 'Gain Allocation, PRR & Timing Comparison',
     waterfallTitle: 'Where the Gross Gain Goes',
     timingChartTitle: 'Current Tax Year vs. Split / Deferred CGT',
-    schematicTitle: 'How UkCapGainsCue Computes Your UK CGT',
+    schematicTitle: 'How UkCapGainsCue Models Your UK CGT',
     schematicSubtitle: 'Deterministic six-stage pipeline executed locally in your browser',
     stepProceeds: '1. Proceeds − Base Cost',
     stepCosts: '2. Allowable Costs',
@@ -161,67 +162,67 @@ export const en: TranslationSchema = {
     languageLabel: 'Language',
   },
   guide: {
-    title: 'UK Capital Gains Tax, PRR & Allowable Costs Guide',
+    title: 'UK Capital Gains Tax, PRR & Tax-Year Timing: Practical Guide',
     subtitle:
-      'Essential rules governing UK residential property, buy-to-let disposals, investment portfolios, and tax-year planning.',
+      'What this simulator solves, step-by-step usage, worked examples, and HMRC rules for residential property, buy-to-let, and investment portfolios.',
     sections: [
       {
-        heading: '1. How Annual Taxable Income and Asset Type Determine Your UK CGT Rate',
+        heading: '1. What This Simulator Solves & How UK CGT Rates Work',
         intro:
-          'Unlike income tax, Capital Gains Tax (CGT) sits on top of your taxable income for the UK tax year (6 April to 5 April). Any unused portion of your Basic Rate Band determines how much of your chargeable gain stays at the basic CGT rate before spilling into the higher rate.',
+          'UkCapGainsCue helps UK homeowners, landlords, and retail investors estimate their Capital Gains Tax exposure before exchanging contracts or selling shares. Unlike income tax, CGT stacks on top of your annual taxable income for the UK tax year (6 April to 5 April).',
         subsections: [
           {
             subheading: 'Basic Rate Headroom vs. Higher / Additional Rate',
-            body: 'For standard UK taxpayers (England, Wales, and Northern Ireland), the Personal Allowance is £12,570 and the Basic Rate Band width is £37,700, creating a £50,270 threshold. If your annual taxable income is £35,000, you have £15,270 of remaining Basic Rate headroom. Any net taxable gain up to £15,270 is taxed at the basic CGT rate (18%), and the excess above £50,270 is taxed at the higher CGT rate (24%).',
+            body: 'For standard UK taxpayers in England, Wales, and Northern Ireland, the Personal Allowance (£12,570) plus the Basic Rate Band (£37,700) gives a £50,270 threshold. If your annual taxable income is £35,000, you retain £15,270 of Basic Rate headroom: chargeable gains up to £15,270 are taxed at 18%, while any excess above £50,270 is taxed at 24%.',
           },
           {
             subheading: 'Residential Property / Buy-to-Let vs. Shares & ETFs',
-            body: 'While standard UK CGT rates converged at 18% (basic) and 24% (higher) for both residential property and shares/other assets from late 2024 onward, compliance and reliefs differ sharply. UK residential property disposals require reporting and payment within 60 days of completion via HMRC’s online CGT property service and may qualify for Private Residence Relief (PRR). Shares and ETFs do not qualify for PRR, are reported through Self Assessment, and are subject to share-matching and 30-day "bed and breakfasting" rules.',
+            body: 'Although headline CGT rates sit at 18% (basic) and 24% (higher) for both residential property and shares/funds, reporting deadlines and reliefs differ substantially. UK residential property gains must be reported and paid within 60 days of completion via HMRC’s online property service and may qualify for Private Residence Relief (PRR). Listed shares and ETFs do not qualify for PRR, are reported via Self Assessment, and must respect the 30-day "bed and breakfasting" matching rule.',
           },
         ],
       },
       {
-        heading: '2. Private Residence Relief (PRR) on Former Homes Turned Buy-to-Let',
+        heading: '2. Step-by-Step Walkthrough: How to Model a Disposal',
         intro:
-          'If you sell a property that was your only or main residence for part of your ownership period and later rented it out or left it vacant, Private Residence Relief exempts the proportion of the gain attributable to qualifying residence periods.',
+          'Follow four quick stages in the interactive panel above to build a clean, printable tax-planning summary without sharing any personal data.',
         subsections: [
           {
-            subheading: 'Total Ownership, Actual Occupation & Final 9-Month Rule',
-            body: 'PRR is calculated on a time-apportioned basis in months: (Actual Occupation Months + Permitted Absence Months + Final Period Exemption) ÷ Total Ownership Months. Provided the property was genuinely your main home at some point, HMRC grants an automatic exemption for the final 9 months of ownership (36 months in specific disabled or care-home cases), even if the property was rented out during those final 9 months.',
+            subheading: 'Step 1 & 2: Income, Proceeds & Allowable Cost Deductions',
+            body: 'Select your asset category and UK tax year, then enter your annual taxable income so the simulator determines remaining Basic Rate headroom. Next, enter sale proceeds, original base cost, and genuine allowable costs—Stamp Duty (SDLT, LBTT, or LTT), legal conveyancing or broker fees, selling commissions, and permanent capital improvement works (such as extensions or loft conversions, excluding routine maintenance).',
           },
           {
-            subheading: 'Why Letting Relief Is Narrow in Practice',
-            body: 'Historically, landlords could claim up to £40,000 of Letting Relief on former homes. Since April 2020, HMRC restricted Letting Relief strictly to situations where the owner shared physical occupancy with a tenant as a lodger at the same time. Standard buy-to-let periods where the owner moved out do not qualify for Letting Relief.',
+            subheading: 'Step 3 & 4: PRR Months & Two-Year Timing Comparison',
+            body: 'For residential properties that were once your main home, enter total ownership months, actual occupation months, permitted absences, and the final 9-month exemption. Finally, test the timing comparator to see how splitting divisible assets across 5 April / 6 April or deferring an exchange to a lower-income year affects total CGT.',
           },
         ],
       },
       {
-        heading: '3. Deducting Allowable Costs Before Applying the Annual Exempt Amount',
+        heading: '3. Practical Worked Examples',
         intro:
-          'Before calculating PRR or applying your Annual Exempt Amount (£3,000 for individuals in 2025/26 and 2026/27), you deduct genuine acquisition, capital improvement, and disposal expenses.',
+          'Real-world disposals often hinge on combining PRR fractions, allowable costs, and tax-year thresholds rather than looking at the headline sale price alone.',
         subsections: [
           {
-            subheading: 'Acquisition Taxes & Legal Conveyancing',
-            body: 'You can deduct Stamp Duty Land Tax (SDLT in England/NI), Land and Buildings Transaction Tax (LBTT in Scotland), or Land Transaction Tax (LTT in Wales), plus solicitor conveyancing fees, valuation fees, and broker commissions incurred on buying and selling the asset.',
+            subheading: 'Example A: Former Main Home Turned Buy-to-Let (120 Months Owned)',
+            body: 'Suppose you bought a flat for £240,000, lived in it for 60 months, then rented it out for 60 months before selling for £420,000 with £30,300 in SDLT, legal, improvement, and agent costs. Net gain before reliefs is £149,700. With 60 months actual occupation plus the automatic final 9 months (69 ÷ 120 = 57.5%), PRR relieves £86,078, leaving £63,623 chargeable before your £3,000 Annual Exempt Amount. Note that Letting Relief only applies if you physically shared occupancy with a lodger.',
           },
           {
-            subheading: 'Capital Improvements vs. Routine Maintenance',
-            body: 'Only capital expenditure that adds lasting value or alters the structure—such as a loft conversion, extension, conservatory, or permanent structural upgrade—is deductible for CGT. Routine repairs, redecorating, boiler servicing, or replacing worn carpets are revenue maintenance expenses (offset against rental income, not CGT). Keep dated invoices and receipts.',
+            subheading: 'Example B: Splitting a Listed ETF Disposal Across Two Tax Years',
+            body: 'Consider an investor earning £32,000 with a £47,340 net gain in an ETF portfolio. Selling 100% in one year uses one £3,000 AEA and pushes £26,070 into the 24% higher rate band. Splitting the sale 50% before 5 April and 50% on or after 6 April utilizes two £3,000 exemptions (£6,000 total) and keeps far more of the gain inside the 18% Basic Rate band—producing a meaningful, verifiable reduction in total CGT.',
           },
         ],
       },
       {
-        heading: '4. Selling in the Current Tax Year vs. Splitting or Deferring Across Tax Years',
+        heading: '4. Private Residence Relief (PRR) & Allowable Costs Checklist',
         intro:
-          'Because UK tax years run from 6 April to 5 April, the timing of a disposal—specifically the exchange of contracts for property or trade date for shares—can substantially change your total CGT bill.',
+          'Accurate record-keeping is essential whenever you claim acquisition taxes, capital improvements, or occupation reliefs on a UK disposal.',
         subsections: [
           {
-            subheading: 'Using Two Annual Exempt Amounts and Basic Rate Bands',
-            body: 'If you hold divisible assets such as listed shares, ETFs, or multiple properties, realizing part of the gain before 5 April and the remainder on or after 6 April lets you utilize two Annual Exempt Amounts (£3,000 + £3,000 = £6,000) and potentially two Basic Rate Band windows. For a single indivisible property, deferring exchange past 5 April into a year when your salary or pension income is lower can shift thousands of pounds of gain from 24% down to 18%.',
+            subheading: 'Capital Improvements vs. Revenue Maintenance',
+            body: 'Only capital works that add lasting structural value (extensions, new bathrooms added where none existed, structural reconfigurations) reduce CGT. Routine repairs, redecorating, boiler servicing, or like-for-like replacements belong against rental income, not capital gains. Retain dated contractor invoices and completion statements.',
           },
           {
-            subheading: 'Practical Constraints & HMRC Anti-Avoidance Rules',
-            body: 'For shares and ETFs, selling and repurchasing the exact same security within 30 days triggers HMRC’s 30-day matching rule, neutralizing the crystallized gain. For property, CGT is locked to the unconditional exchange date rather than completion date. Always weigh market price risk, mortgage costs, and professional advice alongside tax savings.',
+            subheading: 'Exchange Date vs. Completion Date & Anti-Avoidance Rules',
+            body: 'For UK property, the unconditional contract exchange date determines the tax year of disposal, while the 60-day reporting and payment clock starts at completion. For shares and ETFs, repurchasing the exact same holding within 30 days triggers HMRC’s matching rule and unwinds the realized gain. Always weigh market risk and chartered advice alongside tax timing.',
           },
         ],
       },
@@ -268,10 +269,47 @@ export const en: TranslationSchema = {
       },
     ],
   },
+  related: {
+    title: 'Related UK Tools on bastelar.com',
+    subtitle: 'Independent, browser-local planning guides and simulators for UK property, dividends, and estate rules.',
+    openTool: 'Open guide',
+  },
+  trust: {
+    aboutTitle: 'About bastelar.com & Methodology',
+    aboutParagraphs: [
+      'bastelar.com is an independent digital software and editorial catalogue focused on clear, practical simulators and decision guides for personal finance, property, and tax-planning concepts across multiple jurisdictions.',
+      'Each guide is reviewed against published statutory thresholds and official HMRC documentation so users can inspect every step—from gross gain and allowable deductions to Private Residence Relief fractions and Basic vs. Higher Rate bands—with full transparency.',
+      'All utilities in the catalogue are built with a privacy-first architecture: calculations run deterministically inside your own browser without creating accounts, uploading documents, or calling external servers.',
+    ],
+    methodologyTitle: 'Methodological Note',
+    methodologyNote:
+      'Figures are strictly indicative and intended for educational planning and scenario comparison. Statutory rates, allowances, Scottish/Welsh income-tax interactions, and individual PRR facts vary by taxpayer and do not constitute regulated tax, legal, or HMRC advice.',
+    privacyTitle: 'Privacy Policy (Clean Local Execution)',
+    privacySummary:
+      'This tool runs 100% locally in your browser. There are no active advertising networks, no third-party ad cookies, and no server-side storage of your financial inputs. Never enter UTRs, NINOs, addresses, or bank details.',
+    privacyLinkLabel: 'Read full Privacy Policy',
+    cookiesTitle: 'Cookies & Local Storage',
+    cookiesSummary:
+      'No tracking or advertising cookies are set. Only strictly technical browser localStorage keys are used to remember your chosen interface language and your current scenario on this device.',
+    legalTitle: 'Legal Notice',
+    legalSummary:
+      'Published by Bastelar Digital (bastelar.com). Independent informational and planning utility; not affiliated with HM Revenue & Customs (HMRC). Responsible contact: contacto@bastelar.com.',
+    contactTitle: 'Contact & Privacy Rights',
+    contactSummary:
+      'For technical support, content corrections, suggestions, or privacy inquiries, write directly to:',
+    hubLinkLabel: 'Main Catalogue (bastelar.com)',
+  },
+  privacyBanner: {
+    title: 'Privacy & Technical Storage Notice',
+    description:
+      'We only request consent when optional analytics or non-essential storage are active. You can choose essential-only storage at any time.',
+    acceptAll: 'Accept optional analytics',
+    essentialOnly: 'Essential storage only',
+  },
   disclaimer:
-    '100% client-side UK Capital Gains Tax (CGT), Private Residence Relief (PRR), allowable purchase/improvement/sale cost & tax-year timing calculator for residential property, buy-to-let, and investments. Educational and planning utility only — not chartered tax adviser, CPA, legal, or HMRC advice; statutory rates, annual exempt amounts, PRR eligibility, and tax-year rules depend on individual circumstances, ownership history, and HMRC guidance. Never enter UTRs, NINOs, personal addresses, bank accounts, or login credentials. All scenarios, notes, and shared links run locally in your browser without a backend or AI API calls.',
+    '100% client-side UK Capital Gains Tax (CGT), Private Residence Relief (PRR), allowable purchase/improvement/sale cost & tax-year timing simulator for residential property, buy-to-let, and investments. Educational and planning guide only — not chartered tax adviser, CPA, legal, or HMRC advice; statutory rates, annual exempt amounts, PRR eligibility, and tax-year rules depend on individual circumstances, ownership history, and HMRC guidance. Never enter UTRs, NINOs, personal addresses, bank accounts, or login credentials. All scenarios, notes, and shared links run locally in your browser without a backend or remote data transmission.',
   footer: {
-    copyright: 'UkCapGainsCue · Canonical utility at bastelar.com/uk/ukcapgainscue/',
+    copyright: 'UkCapGainsCue · Canonical guide at bastelar.com/uk/ukcapgainscue/',
     localMode: '100% Client-Side Deterministic Engine · Zero Server Storage',
   },
 };

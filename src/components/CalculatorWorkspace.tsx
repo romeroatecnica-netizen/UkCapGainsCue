@@ -138,7 +138,7 @@ export const CalculatorWorkspace: React.FC<CalculatorWorkspaceProps> = ({
   const letPct = (result.prrNonExemptMonths / totalPrrMonths) * 100;
 
   return (
-    <section id="calculator" className="space-y-6">
+    <section id="simulator" className="space-y-6">
       {/* Quick Presets Row */}
       <div className="no-print">
         <div className="mb-2 flex items-center justify-between">

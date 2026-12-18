@@ -3,20 +3,21 @@ import { en } from './en';
 
 export const zh: TranslationSchema = {
   ...en,
-  seoTitle: 'UkCapGainsCue — 英国资本利得税 (CGT) 与 PRR 计算器',
+  seoTitle: 'UkCapGainsCue — 英国资本利得税 (CGT) 与 PRR 模拟器及指南',
   seoDescription:
-    '在浏览器本地精准计算英国资本利得税 (UK CGT)、主要居所减免 (PRR)、可扣除成本 (SDLT/装修/律师费) 及跨财年分拆卖出对比。',
+    '在浏览器本地模拟英国资本利得税 (UK CGT)、主要居所减免 (PRR)、可扣除成本 (SDLT/装修/律师费) 及跨财年分拆卖出对比的实用指南。',
   nav: {
-    calculator: '计算器',
+    backToHub: '全部工具 · bastelar.com',
+    simulator: '模拟器',
     prrCosts: 'PRR 与成本',
     timingSplit: '跨年对比',
-    taxGuide: '税务指南',
+    taxGuide: '实用指南',
     faq: '常见问题',
     printBtn: '打印摘要',
   },
   hero: {
     kicker: '英国资本利得税 · 主要居所减免 PRR · 可扣除成本 · 财年时机对比',
-    h1: '英国资本利得税 (UK CGT)、PRR 与跨财年对比计算器',
+    h1: '英国资本利得税 (UK CGT)、PRR 与跨财年对比模拟器',
     subtitle:
       '测算基本税率 (Basic Rate) 剩余额度与高税率分配、PRR 居住月数减免比例、印花税与资本性装修改造扣除，并对比当期全额出售与跨财年分拆/延期的税负差异。',
     privacyBanner:
@@ -142,6 +143,11 @@ export const zh: TranslationSchema = {
     subtitle: '适用于自住住宅、出租房产 (Buy-to-Let)、股票 ETF 与跨财年规划的核心规则。',
     faqTitle: '英国 CGT 与 PRR 常见问题',
   },
+  related: {
+    title: 'bastelar.com 相关英国工具',
+    subtitle: '独立运行于浏览器的英国房产、股息与税务规划实用指南与模拟器。',
+    openTool: '打开指南',
+  },
   footer: {
     copyright: 'UkCapGainsCue · 规范域名 bastelar.com/uk/ukcapgainscue/',
     localMode: '100% 本地确定性引擎 · 无服务器存储',
@@ -150,20 +156,21 @@ export const zh: TranslationSchema = {
 
 export const ja: TranslationSchema = {
   ...en,
-  seoTitle: 'UkCapGainsCue — 英国キャピタルゲイン税 (CGT) & PRR 計算機',
+  seoTitle: 'UkCapGainsCue — 英国キャピタルゲイン税 (CGT) & PRR シミュレーター',
   seoDescription:
-    '英国キャピタルゲイン税 (UK CGT)、主たる居住用財産控除 (PRR)、許容経費、課税年度の分割・繰延シミュレーションをブラウザ内で完結計算。',
+    '英国キャピタルゲイン税 (UK CGT)、主たる居住用財産控除 (PRR)、許容経費、課税年度の分割・繰延をブラウザ内で完結比較できる実践ガイド。',
   nav: {
-    calculator: '計算機',
+    backToHub: 'ツール一覧 · bastelar.com',
+    simulator: 'シミュレーター',
     prrCosts: 'PRR・経費',
     timingSplit: '年度比較',
-    taxGuide: '税制ガイド',
+    taxGuide: '実践ガイド',
     faq: 'FAQ',
     printBtn: '印刷',
   },
   hero: {
     kicker: '英国キャピタルゲイン税 · 主たる居住用財産控除 PRR · 許容取得費 · 課税年度タイミング',
-    h1: '英国キャピタルゲイン税 (CGT)・PRR・年度タイミング比較計算機',
+    h1: '英国キャピタルゲイン税 (CGT)・PRR・年度タイミング比較シミュレーター',
     subtitle:
       '基本税率枠の残余と高税率の配分、PRR居住月数割合、印紙税(SDLT)や資本的支出の控除、さらに今年度売却と翌年度への分割・繰延の税額差をローカルで試算します。',
     privacyBanner:
@@ -287,6 +294,11 @@ export const ja: TranslationSchema = {
     title: '英国キャピタルゲイン税 (CGT)・PRR・許容経費ガイド',
     subtitle: '居住用不動産、Buy-to-Let、株式・ETF、課税年度タイミング設計の重要ルール。',
     faqTitle: '英国 CGT・PRR に関するよくある質問',
+  },
+  related: {
+    title: 'bastelar.com の関連ツール（英国）',
+    subtitle: 'ブラウザ完結で使える英国不動産・配当・相続の実践ガイドとシミュレーター。',
+    openTool: 'ガイドを開く',
   },
   footer: {
     copyright: 'UkCapGainsCue · bastelar.com/uk/ukcapgainscue/',

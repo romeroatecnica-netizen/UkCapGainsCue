@@ -1,21 +1,22 @@
 import { TranslationSchema } from '../types';
 
 export const es: TranslationSchema = {
-  seoTitle: 'UkCapGainsCue — Calculadora CGT Reino Unido, PRR y Costes',
+  seoTitle: 'UkCapGainsCue — Simulador y Guía de UK Capital Gains Tax y PRR',
   seoDescription:
-    'Calcula el impuesto de ganancias de capital en Reino Unido (UK CGT), Private Residence Relief (PRR), costes admisibles y reparto entre ejercicios fiscales en tu navegador.',
+    'Simulador práctico y guía de ganancias de capital en Reino Unido (UK CGT): modela Private Residence Relief (PRR), costes admisibles y reparto entre ejercicios fiscales en tu navegador.',
   appName: 'UkCapGainsCue',
   nav: {
-    calculator: 'Calculadora',
+    backToHub: 'Volver al catálogo · bastelar.com',
+    simulator: 'Simulador',
     prrCosts: 'PRR y Costes',
     timingSplit: 'Comparativa Fiscal',
-    taxGuide: 'Guía CGT',
+    taxGuide: 'Guía Práctica',
     faq: 'Preguntas',
     printBtn: 'Imprimir Resumen',
   },
   hero: {
     kicker: 'UK Capital Gains Tax · Private Residence Relief · Costes Admisibles · Comparativa Anual',
-    h1: 'Calculadora de Ganancias de Capital UK (CGT), PRR y Timing Fiscal',
+    h1: 'Simulador y Comparador de Ganancias de Capital UK (CGT), PRR y Timing Fiscal',
     subtitle:
       'Modela el margen de tu tramo básico frente al superior, la fracción exenta por Private Residence Relief (PRR), SDLT y mejoras de capital, y compara vender hoy frente a repartir o aplazar al siguiente ejercicio fiscal.',
     privacyBanner:
@@ -133,7 +134,7 @@ export const es: TranslationSchema = {
     waterfallTitle: 'Composición de la Ganancia Bruta',
     timingChartTitle: 'CGT Año Actual vs. Estrategia Repartida / Aplazada',
     schematicTitle: 'Flujo Determinista de UkCapGainsCue',
-    schematicSubtitle: 'Pipeline de seis pasos ejecutado íntegramente en tu navegador',
+    schematicSubtitle: 'Esquema de seis pasos ejecutado íntegramente en tu navegador',
     stepProceeds: '1. Venta − Compra',
     stepCosts: '2. Costes Admisibles',
     stepPrr: '3. Fracción Meses PRR',
@@ -161,67 +162,67 @@ export const es: TranslationSchema = {
     languageLabel: 'Idioma',
   },
   guide: {
-    title: 'Guía de Capital Gains Tax (UK), PRR y Costes Admisibles',
+    title: 'Guía Práctica de UK Capital Gains Tax, PRR y Timing entre Ejercicios',
     subtitle:
-      'Reglas esenciales para vivienda residencial, inmuebles Buy-to-Let, carteras de inversión y planificación entre ejercicios.',
+      'Qué resuelve este simulador, recorrido paso a paso, ejemplos prácticos y reglas de HMRC para vivienda residencial, Buy-to-Let y carteras de inversión.',
     sections: [
       {
-        heading: '1. Cómo Influyen la Renta Anual y el Tipo de Activo en el CGT del Reino Unido',
+        heading: '1. Qué Resuelve Este Simulador y Cómo Funcionan los Tramos CGT en UK',
         intro:
-          'En Reino Unido, la ganancia gravable se suma encima de tu renta anual imponible del ejercicio fiscal (6 de abril al 5 de abril). El margen libre dentro de la banda básica determina qué parte tributa al tipo reducido y qué parte pasa al tramo superior.',
+          'UkCapGainsCue permite a propietarios, arrendadores e inversores minoristas estimar su exposición al Capital Gains Tax británico antes de intercambiar contratos o vender títulos. En Reino Unido, la ganancia gravable se suma encima de tu renta anual imponible del ejercicio (6 de abril al 5 de abril).',
         subsections: [
           {
             subheading: 'Margen de Banda Básica frente a Tramo Superior',
-            body: 'En Inglaterra, Gales e Irlanda del Norte, el mínimo personal es £12,570 y la banda básica alcanza £37,700 adicionales (límite total de £50,270). Si tu renta gravable total es £35,000, dispones de £15,270 de margen básico: esa porción de ganancia tributa al 18% y el exceso por encima de £50,270 tributa al 24%.',
+            body: 'En Inglaterra, Gales e Irlanda del Norte, el mínimo personal (£12,570) sumado a la banda básica (£37,700) establece el límite en £50,270. Si tu renta gravable total es £35,000, dispones de £15,270 de margen básico: esa porción de ganancia tributa al 18% y el exceso sobre £50,270 tributa al 24%.',
           },
           {
             subheading: 'Vivienda / Buy-to-Let frente a Acciones y ETFs',
-            body: 'Aunque los tipos generales son 18% (básico) y 24% (superior) para ambos activos, las obligaciones cambian: los inmuebles residenciales requieren declaración y pago ante HMRC en 60 días desde la escritura (completion) y pueden optar a PRR, mientras que las acciones y ETFs tributan vía Self Assessment y están sujetas a la regla de los 30 días (bed and breakfasting).',
+            body: 'Aunque los tipos generales coinciden en el 18% (básico) y 24% (superior) para ambos activos, las obligaciones difieren: los inmuebles residenciales exigen declaración y pago ante HMRC en 60 días desde la escritura (completion) y pueden optar a PRR, mientras que las acciones y ETFs tributan vía Self Assessment bajo la regla de los 30 días (bed and breakfasting).',
           },
         ],
       },
       {
-        heading: '2. Cómo Funciona Private Residence Relief (PRR) en Antiguas Viviendas Alquiladas',
+        heading: '2. Uso Paso a Paso para Modelar tu Operación',
         intro:
-          'Cuando vendes una casa que fue tu residencia habitual durante parte de la propiedad y después se alquiló o quedó vacía, PRR exime la proporción de ganancia correspondiente a la ocupación cualificada.',
+          'Sigue cuatro pasos rápidos en el panel interactivo para obtener un esquema claro e imprimible sin subir datos personales.',
         subsections: [
           {
-            subheading: 'Meses Totales, Residencia Efectiva y los Últimos 9 Meses',
-            body: 'La fórmula prorratea la ganancia según (Meses de Residencia Efectiva + Ausencias Permitidas + Periodo Final) ÷ Meses Totales de Propiedad. Si la vivienda fue tu hogar habitual en algún momento, HMRC concede automáticamente exención sobre los últimos 9 meses de tenencia aunque estuviera alquilada.',
+            subheading: 'Pasos 1 y 2: Renta Anual, Venta y Costes Admisibles',
+            body: 'Elige la categoría de activo y el ejercicio fiscal UK, e introduce tu renta gravable anual para calcular tu margen de banda básica. Añade precio de venta, compra y costes deducibles: SDLT/LBTT/LTT, honorarios legales o de bróker, comisiones de venta y mejoras de capital permanentes.',
           },
           {
-            subheading: 'Por Qué Letting Relief Es Muy Restringido',
-            body: 'Desde abril de 2020, Letting Relief solo se aplica cuando el propietario convivió físicamente en la vivienda con el inquilino al mismo tiempo. Los periodos en los que te mudaste y alquilaste toda la casa no generan Letting Relief.',
+            subheading: 'Pasos 3 y 4: Cronología PRR y Comparativa en Dos Ejercicios',
+            body: 'Si vendes una antigua residencia habitual, indica meses totales, residencia efectiva, ausencias permitidas y los 9 meses finales. Después compara vender el 100% ahora frente a repartir participaciones alrededor del 5 de abril o aplazar el intercambio a un año con menor renta.',
           },
         ],
       },
       {
-        heading: '3. Deducción de Costes Admisibles (SDLT, Legales, Mejoras y Venta)',
+        heading: '3. Ejemplos Prácticos de Decisión',
         intro:
-          'Antes de aplicar PRR y la Exención Anual (£3,000 por persona en 2025/26 y 2026/27), se descuentan los costes de adquisición, mejora de capital y transmisión.',
+          'En operaciones reales, la combinación de meses de PRR, costes de mejora y fecha de transmisión suele transformar el resultado frente a mirar solo el precio de venta.',
         subsections: [
           {
-            subheading: 'Impuestos Iniciales, Abogados y Comisiones',
-            body: 'Son deducibles el impuesto inicial de compraventa (SDLT, LBTT en Escocia o LTT en Gales), honorarios de conveyancing en compra y venta, tasaciones y comisiones inmobiliarias o de bróker.',
+            subheading: 'Ejemplo A: Antigua Vivienda Habitual Pasada a Buy-to-Let (120 Meses)',
+            body: 'Un piso comprado por £240,000, habitado 60 meses y alquilado otros 60 meses que se vende por £420,000 con £30,300 en SDLT, abogados, mejoras y agencia genera £149,700 de ganancia neta antes de exenciones. Con 60 meses de residencia más los 9 meses finales automáticos (69 ÷ 120 = 57,5%), PRR exime £86,078 y deja £63,623 sujetos antes de aplicar la exención anual de £3,000.',
           },
+          {
+            subheading: 'Ejemplo B: Reparto de ETFs Entre Dos Ejercicios Fiscales',
+            body: 'Un inversor con £32,000 de renta y £47,340 de ganancia neta en ETFs que vende todo en un único año aprovecha una sola exención (£3,000) y tributa parte importante al 24%. Repartiendo un 50% antes del 5 de abril y el 50% desde el 6 de abril aplica dos exenciones anuales (£6,000) y aprovecha dos ventanas de banda básica al 18%.',
+          },
+        ],
+      },
+      {
+        heading: '4. Reglas Clave de Costes Admisibles, PRR y Plazos',
+        intro:
+          'Conservar facturas fechadas y escrituras es imprescindible al deducir gastos o aplicar exenciones residenciales ante HMRC.',
+        subsections: [
           {
             subheading: 'Mejoras de Capital frente a Mantenimiento Ordinario',
             body: 'Solo restan CGT las obras de mejora duraderas (extensiones, conversión de buhardilla, reformas estructurales). Las reparaciones corrientes, pintura o reposición de calderas se deducen de la renta del alquiler, no del CGT.',
           },
-        ],
-      },
-      {
-        heading: '4. Vender en el Ejercicio Actual o Repartir / Aplazar Entre Ejercicios',
-        intro:
-          'Como el ejercicio fiscal británico cambia el 6 de abril, planificar la fecha de intercambio de contratos o venta de participaciones puede ahorrar miles de libras.',
-        subsections: [
           {
-            subheading: 'Aprovechar Dos Exenciones Anuales y Dos Bandas Básicas',
-            body: 'En acciones, ETFs o múltiples activos divisibles, vender una parte antes del 5 de abril y otra a partir del 6 de abril permite aprovechar dos exenciones anuales (£3,000 + £3,000) y dos márgenes de banda básica. En un único inmueble, aplazar el intercambio a un año con menor salario o pensión puede bajar parte de la ganancia del 24% al 18%.',
-          },
-          {
-            subheading: 'Factores Prácticos y Reglas Anti-Elusión',
-            body: 'Ten presente la regla de 30 días en acciones si recompras el mismo valor, y recuerda que en inmuebles la fecha fiscal relevante es el intercambio incondicional de contratos, no el día de entrega de llaves.',
+            subheading: 'Fecha de Intercambio vs. Escritura y Reglas Anti-Elusión',
+            body: 'En inmuebles, la fecha de intercambio incondicional de contratos fija el ejercicio fiscal, mientras el plazo de 60 días corre desde la escritura (completion). En acciones y ETFs, recomprar el mismo activo en 30 días activa la regla de emparejamiento de HMRC.',
           },
         ],
       },
@@ -268,10 +269,47 @@ export const es: TranslationSchema = {
       },
     ],
   },
+  related: {
+    title: 'Herramientas relacionadas en bastelar.com',
+    subtitle: 'Guías prácticas y simuladores locales sobre fiscalidad inmobiliaria, dividendos y sucesiones en Reino Unido.',
+    openTool: 'Abrir guía',
+  },
+  trust: {
+    aboutTitle: 'Sobre bastelar.com y Metodología',
+    aboutParagraphs: [
+      'bastelar.com es un catálogo editorial y técnico independiente centrado en simuladores prácticos y esquemas de decisión para finanzas personales, vivienda y fiscalidad comparada.',
+      'Cada guía se contrasta con los umbrales publicados y la documentación oficial de HMRC para mostrar de forma transparente cada paso del desglose: ganancia bruta, costes admisibles, fracciones PRR y tramos básico y superior.',
+      'Todas las herramientas funcionan con privacidad por diseño: la ejecución es determinista y 100% local en tu navegador, sin cuentas de usuario, subida de documentos ni llamadas a servidores externos.',
+    ],
+    methodologyTitle: 'Nota Metodológica',
+    methodologyNote:
+      'Los importes mostrados tienen carácter estrictamente orientativo y educativo. Los tipos vigentes, exenciones, particularidades de Escocia/Gales y la elegibilidad de PRR dependen de la situación individual y no constituyen asesoramiento fiscal ni legal vinculante.',
+    privacyTitle: 'Política de Privacidad (Ejecución Local Limpia)',
+    privacySummary:
+      'Esta herramienta funciona 100% en local en tu navegador. No hay redes publicitarias activas, no se instalan cookies de anuncios de terceros ni se almacenan tus cifras en servidores. Nunca introduzcas UTR, NINO, direcciones ni cuentas bancarias.',
+    privacyLinkLabel: 'Ver Política de Privacidad completa',
+    cookiesTitle: 'Cookies y Almacenamiento Local',
+    cookiesSummary:
+      'No utilizamos cookies de seguimiento ni publicidad. Solo empleamos claves estrictamente técnicas en el localStorage de tu navegador para recordar tu idioma y conservar tu escenario en este dispositivo.',
+    legalTitle: 'Aviso Legal',
+    legalSummary:
+      'Publicado por Bastelar Digital (bastelar.com). Utilidad informativa independiente sin afiliación con HM Revenue & Customs (HMRC). Responsable y contacto: contacto@bastelar.com.',
+    contactTitle: 'Contacto y Derechos de Privacidad',
+    contactSummary:
+      'Para soporte técnico, sugerencias, correcciones o ejercicio de derechos de privacidad, escribe directamente a:',
+    hubLinkLabel: 'Matriz principal (bastelar.com)',
+  },
+  privacyBanner: {
+    title: 'Aviso de Privacidad y Almacenamiento Técnico',
+    description:
+      'Solo solicitamos consentimiento si hay analítica opcional o tecnologías no esenciales activas. Puedes elegir almacenamiento estrictamente técnico en cualquier momento.',
+    acceptAll: 'Aceptar analítica opcional',
+    essentialOnly: 'Solo almacenamiento técnico',
+  },
   disclaimer:
-    '100% client-side UK Capital Gains Tax (CGT), Private Residence Relief (PRR), allowable purchase/improvement/sale cost & tax-year timing calculator for residential property, buy-to-let, and investments. Educational and planning utility only — not chartered tax adviser, CPA, legal, or HMRC advice; statutory rates, annual exempt amounts, PRR eligibility, and tax-year rules depend on individual circumstances, ownership history, and HMRC guidance. Never enter UTRs, NINOs, personal addresses, bank accounts, or login credentials. All scenarios, notes, and shared links run locally in your browser without a backend or AI API calls.',
+    'Simulador y guía práctica 100% en local para UK Capital Gains Tax (CGT), Private Residence Relief (PRR), costes admisibles de compra/mejora/venta y comparativa entre ejercicios fiscales en vivienda, buy-to-let e inversiones. Uso exclusivamente educativo y orientativo: no sustituye asesoramiento fiscal, legal ni de HMRC. Nunca introduzcas UTR, NINO, direcciones privadas, cuentas bancarias ni credenciales. Todos los escenarios, notas y enlaces compartidos se ejecutan localmente en tu navegador sin backend ni envíos externos.',
   footer: {
-    copyright: 'UkCapGainsCue · Utilidad canónica en bastelar.com/uk/ukcapgainscue/',
+    copyright: 'UkCapGainsCue · Guía canónica en bastelar.com/uk/ukcapgainscue/',
     localMode: 'Motor Determinista 100% Local · Sin Almacenamiento en Servidores',
   },
 };

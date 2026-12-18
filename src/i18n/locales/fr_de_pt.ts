@@ -3,24 +3,25 @@ import { en } from './en';
 
 export const fr: TranslationSchema = {
   ...en,
-  seoTitle: 'UkCapGainsCue — Calculateur UK Capital Gains Tax & PRR',
+  seoTitle: 'UkCapGainsCue — Simulateur & Guide UK Capital Gains Tax et PRR',
   seoDescription:
-    'Calculez la plus-value immobilière et financière au Royaume-Uni (UK CGT), le Private Residence Relief (PRR), les frais déductibles et le fractionnement fiscal en local.',
+    'Simulateur pratique de plus-value immobilière et financière au Royaume-Uni (UK CGT), Private Residence Relief (PRR), frais déductibles et fractionnement fiscal en local.',
   nav: {
-    calculator: 'Calculateur',
+    backToHub: 'Catalogue · bastelar.com',
+    simulator: 'Simulateur',
     prrCosts: 'PRR & Frais',
     timingSplit: 'Comparateur',
-    taxGuide: 'Guide Fiscal',
+    taxGuide: 'Guide Pratique',
     faq: 'FAQ',
     printBtn: 'Imprimer',
   },
   hero: {
     kicker: 'UK Capital Gains Tax · Private Residence Relief · Frais Déductibles · Timing Fiscal',
-    h1: 'Calculateur UK Capital Gains Tax, PRR & Comparateur Annuel',
+    h1: 'Simulateur UK Capital Gains Tax, PRR & Comparateur Annuel',
     subtitle:
       'Modélisez la marge du taux de base face au taux supérieur, la fraction exonérée PRR, les droits SDLT et travaux d’amélioration, et comparez une cession immédiate au report ou fractionnement.',
     privacyBanner:
-      'Calcul 100 % local dans votre navigateur : ne saisissez jamais d’UTR, NINO, adresse personnelle ou coordonnée bancaire.',
+      'Simulation 100 % locale dans votre navigateur : ne saisissez jamais d’UTR, NINO, adresse personnelle ou coordonnée bancaire.',
   },
   presets: {
     label: 'Scénarios Types',
@@ -148,28 +149,34 @@ export const fr: TranslationSchema = {
     subtitle: 'Comprendre l’impôt britannique sur les plus-values immobilières, Buy-to-Let et portefeuilles boursiers.',
     faqTitle: 'Questions Fréquentes sur le CGT au Royaume-Uni',
   },
+  related: {
+    title: 'Outils associés sur bastelar.com',
+    subtitle: 'Guides pratiques et simulateurs locaux dédiés à la fiscalité britannique.',
+    openTool: 'Ouvrir le guide',
+  },
   footer: {
-    copyright: 'UkCapGainsCue · Domaine canonique bastelar.com/uk/ukcapgainscue/',
+    copyright: 'UkCapGainsCue · Guide canonique bastelar.com/uk/ukcapgainscue/',
     localMode: 'Moteur 100 % Local · Aucune Donnée Envoyée',
   },
 };
 
 export const de: TranslationSchema = {
   ...en,
-  seoTitle: 'UkCapGainsCue — UK Capital Gains Tax & PRR Rechner',
+  seoTitle: 'UkCapGainsCue — UK Capital Gains Tax, PRR & Timing-Simulator',
   seoDescription:
-    'Berechnen Sie die britische Kapitalertragsteuer (UK CGT), Private Residence Relief (PRR), abzugsfähige Kosten und Steuerjahr-Splitting lokal im Browser.',
+    'Praxisnaher Simulator und Guide für britische Kapitalertragsteuer (UK CGT), Private Residence Relief (PRR), abzugsfähige Kosten und Steuerjahr-Splitting lokal im Browser.',
   nav: {
-    calculator: 'Rechner',
+    backToHub: 'Zur Übersicht · bastelar.com',
+    simulator: 'Simulator',
     prrCosts: 'PRR & Kosten',
     timingSplit: 'Jahresvergleich',
-    taxGuide: 'Steuer-Guide',
+    taxGuide: 'Praxis-Guide',
     faq: 'FAQ',
     printBtn: 'Drucken',
   },
   hero: {
     kicker: 'UK Capital Gains Tax · Private Residence Relief · Abzugsfähige Kosten · Timing',
-    h1: 'UK Capital Gains Tax, PRR & Steuerjahr-Vergleichsrechner',
+    h1: 'UK Capital Gains Tax, PRR & Steuerjahr-Komparator',
     subtitle:
       'Modellieren Sie Basic- vs. Higher-Rate-Spielraum, zeitanteilige Private Residence Relief (PRR), SDLT & Modernisierungskosten sowie den Vergleich zwischen Sofortverkauf und Aufteilung auf zwei Steuerjahre.',
     privacyBanner:
@@ -295,6 +302,11 @@ export const de: TranslationSchema = {
     subtitle: 'Wesentliche Regeln für Wohnimmobilien, Buy-to-Let, Wertpapiere und Steuerjahr-Timing.',
     faqTitle: 'Häufige Fragen zu UK CGT & PRR',
   },
+  related: {
+    title: 'Ähnliche Tools auf bastelar.com',
+    subtitle: 'Unabhängige, lokal laufende Praxis-Guides und Simulatoren für britische Steuerthemen.',
+    openTool: 'Guide öffnen',
+  },
   footer: {
     copyright: 'UkCapGainsCue · Kanonische URL bastelar.com/uk/ukcapgainscue/',
     localMode: '100 % Client-Side · Keine Server-Speicherung',
@@ -303,20 +315,21 @@ export const de: TranslationSchema = {
 
 export const pt: TranslationSchema = {
   ...en,
-  seoTitle: 'UkCapGainsCue — Calculadora UK Capital Gains Tax e PRR',
+  seoTitle: 'UkCapGainsCue — Simulador e Guia UK Capital Gains Tax e PRR',
   seoDescription:
-    'Calcule o imposto sobre mais-valias no Reino Unido (UK CGT), Private Residence Relief (PRR), custos dedutíveis e divisão por ano fiscal no navegador.',
+    'Simulador prático de imposto sobre mais-valias no Reino Unido (UK CGT), Private Residence Relief (PRR), custos dedutíveis e divisão por ano fiscal no navegador.',
   nav: {
-    calculator: 'Calculadora',
+    backToHub: 'Catálogo · bastelar.com',
+    simulator: 'Simulador',
     prrCosts: 'PRR e Custos',
     timingSplit: 'Comparador',
-    taxGuide: 'Guia CGT',
+    taxGuide: 'Guia Prático',
     faq: 'FAQ',
     printBtn: 'Imprimir',
   },
   hero: {
     kicker: 'UK Capital Gains Tax · Private Residence Relief · Custos Dedutíveis · Timing Fiscal',
-    h1: 'Calculadora de Mais-Valias UK (CGT), PRR e Comparador Fiscal',
+    h1: 'Simulador de Mais-Valias UK (CGT), PRR e Comparador Fiscal',
     subtitle:
       'Modele a margem da taxa básica face à taxa superior, fração isenta por Private Residence Relief (PRR), SDLT e obras de melhoria, e compare vender agora ou repartir entre anos fiscais.',
     privacyBanner:
@@ -442,8 +455,13 @@ export const pt: TranslationSchema = {
     subtitle: 'Regras essenciais para habitação, imóveis Buy-to-Let, ações e planeamento entre anos fiscais.',
     faqTitle: 'Perguntas Frequentes sobre UK CGT e PRR',
   },
+  related: {
+    title: 'Ferramentas relacionadas em bastelar.com',
+    subtitle: 'Guias práticos e simuladores locais para fiscalidade imobiliária e investimentos no Reino Unido.',
+    openTool: 'Abrir guia',
+  },
   footer: {
-    copyright: 'UkCapGainsCue · Domínio canónico bastelar.com/uk/ukcapgainscue/',
+    copyright: 'UkCapGainsCue · Guia canónico bastelar.com/uk/ukcapgainscue/',
     localMode: 'Motor 100% Local · Sem Envio para Servidores',
   },
 };
